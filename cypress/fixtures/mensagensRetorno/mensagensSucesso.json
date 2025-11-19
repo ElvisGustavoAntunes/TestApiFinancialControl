@@ -1,0 +1,10 @@
+{
+    "trasactions":{
+        "sucessoCriacao":"Transação criada com sucesso.",
+        "atualizacaoSucesso":"Transação atualizada com sucesso.",
+        "delecaoSucesso":"Transação deletada com sucesso."
+    },
+    "user":{
+        "userCriado":"Usuário criado com sucesso."
+    }
+}

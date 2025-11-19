@@ -1,0 +1,11 @@
+{
+    "apiPaths": {
+        "healthAuth": "/health",
+        "statusPublic": "/status",
+        "findAllTransactions": "/transactions",
+        "findAllByType": "/transactions/",
+        "createTransaction": "/transactions",
+        "updateTransaction": "/transactions/",
+        "deleteTransaction": "/transactions/"
+    }
+}

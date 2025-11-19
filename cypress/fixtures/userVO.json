@@ -1,0 +1,6 @@
+{
+    "apiPaths": {
+        "createUser": "/users",
+        "authenticateUser": "/users/authenticate"
+    }
+}
